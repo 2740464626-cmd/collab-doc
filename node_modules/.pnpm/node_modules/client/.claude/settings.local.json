@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls d:/collab-doc/node_modules/@tiptap/core 2>&1 && echo \"FOUND\" || echo \"NOT FOUND\")",
+      "Read(//d/collab-doc/node_modules/@tiptap/**)",
+      "Bash(timeout 10 pnpm dev)",
+      "Bash(rm -rf d:/collab-doc/node_modules d:/collab-doc/client/node_modules d:/collab-doc/pnpm-lock.yaml)",
+      "Bash(pnpm install *)",
+      "Bash(cd d:/collab-doc && pnpm install 2>&1)",
+      "Read(//d/collab-doc/**)",
+      "Bash(timeout 8 pnpm dev)"
+    ],
+    "additionalDirectories": [
+      "d:\\collab-doc"
+    ]
+  }
+}

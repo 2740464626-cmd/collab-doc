@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//d/collab-doc/client/node_modules/@tiptap/extension-collaboration/src/**)",
+      "Read(//d/collab-doc/node_modules/.pnpm/@tiptap+extension-collabora_3cd19f792059f98081daed6748b2bf89/node_modules/@tiptap/extension-collaboration/src/**)"
+    ]
+  }
+}

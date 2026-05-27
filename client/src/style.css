@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+/* 自定义主题 */
+@theme {
+  --color-primary: #3b82f6;
+  --color-primary-hover: #2563eb;
+}
+
+/* 基础样式 */
+body {
+  margin: 0;
+  padding: 0;
+}
